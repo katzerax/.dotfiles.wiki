@@ -1,3 +1,4 @@
+Last Verified: Jul 2, 2025
 ## Intro
 
 Arch is different from most distros in that when you are installing it boots you into a terminal instead of a graphical environment.
@@ -111,3 +112,33 @@ In any case, when you have your configuration set up, press "Install", and it'll
 
 ## SDDM Fix
 Note for KDE Users: At first, the SDDM/Login screen will use the fallback theme instead of Breeze. You can fix this by going into System Settings, Colors & Themes, Login Screen (SDDM), click "Breeze", and click Apply.
+
+## Nvidia DRM Modeset
+If you're on Nvidia and don't intend to use the Nouveau driver, make sure to set the kernel parameter `nvidia_drm.modeset=1`. To do it with Grub or systemd-boot:
+### Grub
+Edit /etc/default/grub, find the `GRUB_CMDLINE_LINUX_DEFAULT=""` line, if there isnt any options just put `nvidia_drm.modeset=1` between the quotes, if there are options there append `nvidia_drm.modeset=1` to the other options with a space in between, e.x: 
+```
+GRUB_CMDLINE_LINUX_DEFAULT="loglevel=3 quiet splash nvidia_drm.modeset=1"
+```
+Save the file, then run:
+```
+sudo grub-mkconfig -o /boot/grub/grub.cfg
+```
+And you should be all set.
+
+### systemd-boot
+You'll need to look in /boot/loader/entries/ for, well, your systemd-boot entries. By default, the entry should look roughly like so:
+```
+title   Arch Linux
+linux   /vmlinuz-linux
+initrd  /initramfs-linux.img
+options root=PARTUUID=<your-root-partition-uuid> rw
+```
+Append nvidia_drm.modeset=1 to your options line, space in between it and the previous options. I.e:
+```
+title   Arch Linux
+linux   /vmlinuz-linux
+initrd  /initramfs-linux.img
+options root=PARTUUID=<your-root-partition-uuid> rw nvidia-drm.modeset=1
+```
+And you should be all set.
