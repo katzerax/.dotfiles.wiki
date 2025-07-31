@@ -109,4 +109,5 @@ Automatic Time Sync (NTP)
 
 In any case, when you have your configuration set up, press "Install", and it'll wipe the drive you put in Disk Configuration and install Arch fresh to it. When that is done, press Reboot, and it will reboot into your Arch installation. 
 
+## SDDM Fix
 Note for KDE Users: At first, the SDDM/Login screen will use the fallback theme instead of Breeze. You can fix this by going into System Settings, Colors & Themes, Login Screen (SDDM), click "Breeze", and click Apply.
