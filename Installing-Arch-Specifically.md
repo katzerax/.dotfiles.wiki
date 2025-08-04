@@ -117,7 +117,11 @@ In any case, when you have your configuration set up, press "Install", and it'll
 Note for KDE Users: At first, the SDDM/Login screen will use the fallback theme instead of Breeze. You can fix this by going into System Settings, Colors & Themes, Login Screen (SDDM), click "Breeze", and click Apply.
 
 ## Nvidia DRM Modeset
-If you're on Nvidia and don't intend to use the Nouveau driver, make sure to set the kernel parameter `nvidia_drm.modeset=1`. To do it with Grub or systemd-boot:
+NOTE: According to the [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA#DRM_kernel_mode_setting), "Starting from [nvidia-utils](https://archlinux.org/packages/?name=nvidia-utils) 560.35.03-5, DRM defaults to enabled." If you installed through Archinstall and selected "NVIDIA (Open Kernel Module)", it will have installed `nvidia-open-dkms` on a version *after* 560, so the steps below **are probably completely unecessary.** To check if DRM is currently enabled, run `sudo cat /sys/module/nvidia_drm/parameters/modeset`. If the output is "Y", you **need not proceed**. I would even encourage you NOT TO if the output is Y. _**Messing with kernel parameters is an easy way to brick your system!**_
+
+IF the output is "N", you will need to enable DRM, assuming you don't plan on primarily using the Nouveau driver. The following steps will walk you through doing that:
+
+Set the kernel parameter `nvidia_drm.modeset=1`. To do it with Grub or systemd-boot:
 ### Grub
 Edit /etc/default/grub, find the `GRUB_CMDLINE_LINUX_DEFAULT=""` line, if there isnt any options just put `nvidia_drm.modeset=1` between the quotes, if there are options there append `nvidia_drm.modeset=1` to the other options with a space in between, e.x: 
 ```
