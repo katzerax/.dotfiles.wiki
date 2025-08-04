@@ -42,7 +42,7 @@ First we synchronize the repositories:
 ```
 pacman -Syy
 ```
-Then we check if theres a newer version of `archinstall`:
+Then we check if theres a newer version of `archinstall` (by installing archinstall):
 ```
 pacman -S archinstall
 ```
