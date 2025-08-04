@@ -119,7 +119,7 @@ Note for KDE Users: At first, the SDDM/Login screen will use the fallback theme 
 ## Nvidia DRM Modeset
 NOTE: According to the [Arch Wiki](https://wiki.archlinux.org/title/NVIDIA#DRM_kernel_mode_setting), "Starting from [nvidia-utils](https://archlinux.org/packages/?name=nvidia-utils) 560.35.03-5, DRM defaults to enabled." If you installed through Archinstall and selected "NVIDIA (Open Kernel Module)", it will have installed `nvidia-open-dkms` on a version *after* 560, so the steps below **are probably completely unecessary.** To check if DRM is currently enabled, run `sudo cat /sys/module/nvidia_drm/parameters/modeset`. If the output is "Y", you **need not proceed**. I would even encourage you NOT TO if the output is Y. _**Messing with kernel parameters is an easy way to brick your system!**_
 
-IF the output is "N", you will need to enable DRM, assuming you don't plan on primarily using the Nouveau driver. The following steps will walk you through doing that:
+IF the output is "N", you will need to enable DRM, assuming you don't plan on primarily using the Nouveau driver. The following steps will walk you through doing that.
 
 Set the kernel parameter `nvidia_drm.modeset=1`. To do it with Grub or systemd-boot:
 ### Grub
