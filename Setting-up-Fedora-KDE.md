@@ -1,5 +1,5 @@
 ## Intro, Third Party Repos, Flatpaks
-Written Aug 3 2025.
+Written Aug 4 2025.
 
 This guide will walk you through setting up RPM Fusion and the proprietary Nvidia driver on Fedora, specifically Fedora KDE. It will also cover ensuring Fedora Flatpaks are not enabled by default, and that Flathub is. Basically, this guide walks you through how I would set up Fedora after installing it. 
 
