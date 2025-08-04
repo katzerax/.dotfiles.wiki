@@ -1,4 +1,4 @@
-Last Verified: Jul 2, 2025
+Last Verified: Aug 1, 2025
 ## Intro
 
 Arch is different from most distros in that when you are installing it boots you into a terminal instead of a graphical environment.
@@ -93,8 +93,11 @@ Profile
 - Greeter
     - SDDM
 
-Audio
-- Pipewire (always use pipewire)
+Applications
+- Bluetooth
+    - Enabled
+- Audio
+    - Pipewire (always use pipewire)
 
 Network Configuration
 - Use NetworkManager
