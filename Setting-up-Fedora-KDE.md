@@ -90,6 +90,9 @@ sudo dnf -y install cuda-toolkit
 And you should be all set! Now you can install Steam and start gaming and stuff!
 
 Sources (outside of my own trial and error!):
+
 https://rpmfusion.org/Configuration
+
 https://rpmfusion.org/Howto/NVIDIA
+
 https://rpmfusion.org/Howto/CUDA
