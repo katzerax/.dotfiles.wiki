@@ -9,4 +9,4 @@ Installing/Setting up Linux:
 - [Setting up Fedora KDE](https://github.com/katzerax/.dotfiles/wiki/Setting-up-Fedora-KDE)
 
 Technical Guides:
-- [Swap Shenanigans]()
+- [Swap Shenanigans](https://github.com/katzerax/.dotfiles/wiki/Swap-Shenanigans)
