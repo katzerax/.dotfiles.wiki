@@ -13,7 +13,7 @@ And you can see the location of existing Swap with:
 ```
 swapon --show
 ```
-You can add additional Swap to existing Swap without issue, you just have to make sure you update your [Fstab]() file accordingly. 
+You can add additional Swap to existing Swap without issue, you just have to make sure you update your [Fstab](https://github.com/katzerax/.dotfiles/wiki/Fstab) file accordingly. 
 
 ## Swap Creation
 ### EXT4
