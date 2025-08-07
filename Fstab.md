@@ -1,4 +1,3 @@
-## Intro
 Your Linux install most likely has a fstab file located at `/etc/fstab`. This file is responsible for automatic storage mounting at system boot. You may find it annoying to have to authorize mounting a drive every time you want to access it after a reboot, this solves that issue.
 
 First, take a look at your drives and their UUIDs by running:
