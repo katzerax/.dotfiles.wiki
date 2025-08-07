@@ -2,10 +2,11 @@ Welcome to my Linux wiki! I include it in my .dotfiles repository because this i
 
 I have opinions on software! So, for many guides here, I will assume that you have or want to have KDE. I'll assume that you want Wayland over xorg, Pipewire over Pulseaudio, proprietary NVIDIA drivers over Nouveau, Flathub over Fedora Flatpak, etc. You can make a lot of these guides work with other software, I just write them with these in mind, and if you don't have opinions yourself on them or don't even know what any of that is, I think these are good defaults that most people would like.
 
-Installing Linux:
+Installing/Setting up Linux:
 - [Flashing to and Booting From a USB](https://github.com/katzerax/.dotfiles/wiki/Flashing-to-and-Booting-From-a-USB)
 - [Installing Most Distros](https://github.com/katzerax/.dotfiles/wiki/Installing-Most-Distros)
 - [Installing Arch Specifically](https://github.com/katzerax/.dotfiles/wiki/Installing-Arch-Specifically)
-
-Setting up Linux:
 - [Setting up Fedora KDE](https://github.com/katzerax/.dotfiles/wiki/Setting-up-Fedora-KDE)
+
+Technical Guides:
+- [Swap Shenanigans]()
