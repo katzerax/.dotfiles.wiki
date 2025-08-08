@@ -17,7 +17,7 @@ You can add additional Swap to existing Swap without issue, you just have to mak
 
 ## Swap Creation
 ### EXT4
-Ext4 swap creation is pretty straightforward. For organizing/standardizing sake, I will make a swapfile in /swap/ named swapfile. Many distros that come with ext4 have a swapfile located at /swapfile. See the Swap Deletion section at the bottom of this guide if you want to move your existing swap to this directory (just delete and remake it following this section).
+Ext4 swap creation is pretty straightforward. For organizing/standardizing sake, I will make a swapfile in /swap/ named swapfile. Many distros that come with ext4 have a swapfile located at /swapfile. See the Swap Deletion section at the bottom of this guide if you want to move your existing swap to this directory (just delete and remake it following this section, and don't forget to either delete, comment out, or modify the existing fstab entry).
 
 Make a /swap folder:
 ```
